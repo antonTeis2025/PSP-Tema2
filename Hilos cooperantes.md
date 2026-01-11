@@ -1,0 +1,1 @@
+[[Hilo]]s ejecutados **simultáneamente** pero que **acceden a los mismos recursos** (ficheros, datos en memoria...). Aquí las políticas de [[Planificación de hilos]] del sistema no son suficientes, el **programador debe tomar el control** para acceder de **manera síncrona**, para que la ejecución sea segura y no cause problemas interfiriendo en el resultado.

@@ -1,0 +1,1 @@
+Son aquellos [[hilo]]s que **se ejecutan simultáneamente** o concurrentemente pero **no comparten ni modifican recursos comunes**. Cada hilo tiene sus propios datos y tareas, y no interfieren con los otros hilos. La ejecución es **asíncrona**.
